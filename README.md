@@ -122,13 +122,6 @@ Estudo de Ciência de Dados voltado à identificação de transações fraudulen
 - Engenharia de dados, processamento distribuído e computação em nuvem.
 - Sensoriamento remoto e análise de dados geoespaciais.
 
-## Outros estudos e projetos
-
-- [Análise de dados e ETL](https://github.com/nadjaguerra/PYTHON_Analise-de-dados): notebooks com Pandera, Matplotlib e Seaborn.
-- [API REST com TypeScript](https://github.com/nadjaguerra/API-REST-Typescript): desenvolvimento com Express e TypeORM.
-- [Aplicativo de tarefas](https://github.com/nadjaguerra/To-Do-List): aplicação com React e Next.js.
-- [Exercícios com Sequelize](https://github.com/nadjaguerra/FAP_Softex).
-
 ---
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nadjaguerra/)
